@@ -1,6 +1,6 @@
 import {
   mobile,
-  backend,
+  
   creator,
   web,
   javascript,
@@ -42,22 +42,27 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
+    title: "Front-End Developer",
     icon: web,
+    id: 1,
   },
   {
-    title: "React Native Developer",
+    title: "React.js Developer",
     icon: mobile,
+    id: 2,
   },
   {
-    title: "Backend Developer",
-    icon: backend,
+    title: "Freelance",
+    icon: web,
+    id: 3,
   },
   {
-    title: "Content Creator",
+    title: "UI/UX Enthusiast",
     icon: creator,
+    id: 4,
   },
 ];
+
 
 const technologies = [
   {

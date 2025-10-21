@@ -1,21 +1,20 @@
 import { Link } from "react-router-dom";
 import { useState } from "react";
-import { styles } from "../../Styles";
 import { navLinks } from "../../constants";
 import { logo, menu, close } from "../../assets/assets";
 
 const Navbar = () => {
   const [active, setActive] = useState("");
   const [toggle, setToggle] = useState(false);
-  console.log(toggle);
+
   return (
     <nav
-      className={` ${styles.paddingX} w-full flex items-center  fixed top-0 sm:h-17 h-14 z-20 bg-[#050816]  `}
+      className={` sm:py-16 py-6 w-full flex items-center  fixed top-0 sm:h-17 h-14 z-20 bg-[#050816]  `}
     >
-      <div className="w-[95%] flex  justify-between items-center max-y-7xl      ">
+      <div className="w-[90%] flex  justify-between items-center max-y-7xl      ">
         <Link
           to="/"
-          className="flex items-center gap-2"
+          className="flex items-center gap-2 w-[270px] sm:w-[500px] justify-center "
           onClick={() => {
             setActive("");
             setToggle(!toggle);
@@ -42,6 +41,7 @@ const Navbar = () => {
           ))}
         </ul>
 
+          {/* mo */}
         <div className="sm:hidden flex flex-1 justify-end items-center ">
           <img
             src={toggle ? close : menu}
